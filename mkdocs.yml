@@ -41,6 +41,10 @@ nav:
   - Changelog: changelog.md
   - Contributing: contributing.md
 
+# Internal project records (Compass), not part of the published site.
+exclude_docs: |
+  compass/
+
 plugins:
   - search
   - mkdocstrings:
